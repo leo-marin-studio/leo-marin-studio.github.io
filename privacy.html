@@ -21,7 +21,8 @@ h2{margin-top:2em}
 <p>Aplikacija je interno orodje Leo Marin Studio. Video predoglede, ki jih pripravi studio, naloži v Google Drive računa studia, da jih lahko delimo s strankami.</p>
 
 <h2>Do katerih podatkov dostopa</h2>
-<p>Aplikacija uporablja samo Google dovoljenje <code>https://www.googleapis.com/auth/drive.file</code>. To pomeni, da lahko ustvarja, ureja in briše samo datoteke, ki jih je sama ustvarila. Do drugih datotek v Google Drivu nima dostopa. Ne bere e-pošte, stikov ali drugih podatkov Google računa.</p>
+<p>Aplikacija uporablja samo Google dovoljenje <code>https://www.googleapis.com/auth/drive.file</code>. To pomeni, da lahko ustvarja, ureja in briše samo datoteke, ki jih je sama ustvarila. Do drugih datotek v Google Drivu nima dostopa.</p>
+<p>Poleg tega uporablja dovoljenje <code>https://www.googleapis.com/auth/gmail.send</code>, s katerim lahko z računa studia <strong>samo pošilja</strong> e-pošto (npr. povezavo do video predogleda stranki). E-pošte ne bere, ne briše in ne ureja ter nima dostopa do stikov ali drugih podatkov Google računa.</p>
 
 <h2>Uporaba in hramba podatkov</h2>
 <p>Dostopni žeton se hrani varno in se uporablja samo za nalaganje datotek studia. Podatkov ne prodajamo, ne delimo s tretjimi osebami in jih ne uporabljamo za oglaševanje. Uporaba podatkov, pridobljenih prek Google API-jev, je skladna z <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, vključno z zahtevami za omejeno uporabo (Limited Use).</p>
@@ -34,6 +35,6 @@ h2{margin-top:2em}
 
 <hr>
 <h1 lang="en">Privacy policy (English)</h1>
-<p lang="en"><strong>Leo Marin Studio uploader</strong> is an internal tool of Leo Marin Studio that uploads video previews created by the studio to the studio's own Google Drive. It uses only the <code>drive.file</code> scope, so it can access only files it created itself. No other Google account data is accessed. Data is not sold, shared with third parties or used for advertising. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time at myaccount.google.com/permissions. Contact: leo.marin.studio@gmail.com.</p>
+<p lang="en"><strong>Leo Marin Studio uploader</strong> is an internal tool of Leo Marin Studio that uploads video previews created by the studio to the studio's own Google Drive. It uses only the <code>drive.file</code> scope, so it can access only files it created itself, and the <code>gmail.send</code> scope, which lets it only send email from the studio's account (e.g. a preview link to a client); it cannot read, delete or modify email. No other Google account data is accessed. Data is not sold, shared with third parties or used for advertising. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time at myaccount.google.com/permissions. Contact: leo.marin.studio@gmail.com.</p>
 </body>
 </html>
